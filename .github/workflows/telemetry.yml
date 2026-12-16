@@ -3,7 +3,7 @@ name: Telemetry Sampler
 on:
   schedule:
     # Runs every 30 minutes (stagger per shard repo if desired)
-    - cron: '24,54 * * * *'
+    - cron: '17,37,57 * * * *'
   workflow_dispatch:
     inputs:
       partition_id:
